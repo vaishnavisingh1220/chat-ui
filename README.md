@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🤖 AI Chat UI (Next.js + Tailwind CSS)
 
-## Getting Started
+A clean, responsive AI chatbot interface built using Next.js (App Router) and Tailwind CSS.  
+This project simulates a real chat experience with a mock API, smooth UI, and modern design.
 
-First, run the development server:
+---
+
+## 🚀 Features
+
+- 💬 Chat interface with user & bot messages
+- 🎨 Clean and minimal UI (ChatGPT-inspired)
+- ⚡ Real-time message updates using React state
+- ⏳ Typing indicator animation
+- 🔁 Mock API integration with delay
+- 📱 Fully responsive (desktop + mobile)
+- ✨ Message fade-in animations
+
+---
+
+## 🛠️ Tech Stack
+
+- Next.js (App Router)
+- React
+- TypeScript
+- Tailwind CSS
+
+---
+
+## ▶️ How to Run Locally
+
+1. Clone the repository:
 
 ```bash
+git clone https://github.com/vaishnavisingh1220/chat-ui.git
+cd chat-ui
+
+2. install dependencies:
+npm install
+Run the development server:
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Open in browser:
+http://localhost:3000
+🌐 Live Demo
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+👉 https://chat-7f5iketg2-vaishnavisingh1220s-projects.vercel.app/
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+🧠 How It Works
+Messages are stored using React useState
+Each message contains:
+id
+content
+role (user / assistant)
+timestamp
+When a user sends a message:
+It is instantly added to the UI
+A typing indicator appears
+A request is sent to /api/chat
+Mock response is returned after delay
+Bot message is displayed
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+⚠️ Challenges Faced
 
-## Learn More
+1. Message Alignment Issues
+Problem: Messages were not aligned properly and looked messy
+Solution: Used flexbox and max-width constraints for clean layout
 
-To learn more about Next.js, take a look at the following resources:
+2. Text Overflow in Chat Bubbles
+Problem: Text was breaking vertically (one letter per line)
+Solution: Removed w-fit and used break-words + proper width control
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. Auto-scroll Not Working
+Problem: Chat did not scroll to latest message
+Solution: Used useRef and scrollIntoView()
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+4. UI Spacing & Professional Layout
+Problem: Layout looked unstructured
+Solution: Centered content using max-w-3xl mx-auto and improved spacing
 
-## Deploy on Vercel
+📌 Future Improvements
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+🤖 Integrate real AI (OpenAI API)
+🌙 Add dark mode
+💾 Save chat history (localStorage)
+✨ Streaming responses (like ChatGPT)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+👩‍💻 Author
+Vaishnavi Singh
